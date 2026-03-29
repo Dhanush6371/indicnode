@@ -107,20 +107,3 @@ npm run dev
 
 Open `http://localhost:5173`
 
-## Configuration
-
-Edit `backend/utils/config.py`:
-- `similarity_threshold`: 0.70 (how strict domain restriction is)
-- `max_tokens`: 150 (response length limit)
-- `chunk_size`: 400 (document chunk size)
-- `top_k_results`: 3 (how many chunks to retrieve)
-
-## What's Missing for Production
-
-- Authentication (JWT tokens, API keys)
-- Persistent metrics (Prometheus, database)
-- Conversation history (session storage)
-- Better monitoring (logging, alerts, tracing)
-- Containerization (Docker, Kubernetes)
-- Caching (Redis for common queries)
-- Incremental indexing (update without full rebuild)
